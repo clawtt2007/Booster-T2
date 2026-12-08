@@ -13,6 +13,12 @@
 
 示例轨迹共 171 帧，30 FPS，时长 5.7 秒。CSV 表头与 Booster Assets 的 `t2_dance.csv` 一致。读取本项目轨迹时将输入采样率设为 30 FPS。[示例 CSV](examples/t2_kick/kick_t2.csv) · [示例 IK 标定](examples/t2_kick/kick_t2.ik.json) · [Booster Assets 格式说明](https://github.com/BoosterRobotics/booster_assets/blob/12a97516f57469078707afb587a5f84c1cb110d1/README.md#motion-csv-format)
 
+| 已保存的输入和人体动作 | 文件 |
+| --- | --- |
+| 踢球视频 | [原始录像](examples/t2_kick/video/kick_original.mp4) · [推理使用的 30 FPS 视频](examples/t2_kick/video/kick_1_30fps.mp4) |
+| GVHMR 预测 | [hmr4d_results.pt](examples/t2_kick/gvhmr/hmr4d_results.pt) |
+| GVHMR 预览 | [原画面叠加](examples/t2_kick/gvhmr/1_incam.mp4) · [世界坐标回放](examples/t2_kick/gvhmr/2_global.mp4) · [并排对照](examples/t2_kick/gvhmr/input_3_incam_global_horiz.mp4) |
+
 ## 准备环境
 
 需要 Linux x86-64、Conda、`uv`、FFmpeg（含 `ffprobe`）和可用的 NVIDIA CUDA 驱动。已在 RTX 5060 Laptop GPU、Python 3.10.22、PyTorch 2.7.1+cu128 和 MuJoCo 3.17.0 上验证。以下命令中的 Python 扩展从源码构建时需要 C/C++ 编译工具链。
@@ -60,11 +66,11 @@ GVHMR/inputs/checkpoints/
 
 ## 运行
 
-从仓库根目录执行，将视频路径、等效焦距和站立帧替换为自己的输入。
+从仓库根目录执行即可复跑踢球示例。处理新视频时按实际输入设置视频路径、全画幅等效焦距和站立帧。
 
 ```bash
 ./t2_kick/retarget_video_t2.py \
-  --video /path/to/kick_30fps.mp4 \
+  --video examples/t2_kick/video/kick_1_30fps.mp4 \
   --f-mm 24 \
   --calibration-frame 70
 ```
@@ -75,7 +81,7 @@ GVHMR/inputs/checkpoints/
 
 ```bash
 ./t2_kick/retarget_video_t2.py \
-  --gvhmr-results /path/to/hmr4d_results.pt \
+  --gvhmr-results examples/t2_kick/gvhmr/hmr4d_results.pt \
   --calibration-frame 70
 ```
 
