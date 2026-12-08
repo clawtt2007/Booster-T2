@@ -1,0 +1,731 @@
+aiohappyeyeballs==2.7.1
+    # via aiohttp
+aiohttp==3.14.5
+    # via fsspec
+aiosignal==1.4.0
+    # via aiohttp
+annotated-doc==0.0.6
+    # via typer
+annotated-types==0.8.0
+    # via pydantic
+antlr4-python3-runtime==4.9.3
+    # via hydra-core
+anyio==4.16.0
+    # via
+    #   httpx
+    #   httpx2
+    #   jupyter-server
+argon2-cffi==25.1.0
+    # via jupyter-server
+argon2-cffi-bindings==26.2.0
+    # via argon2-cffi
+arrow==1.4.0
+    # via isoduration
+asttokens==3.0.2
+    # via stack-data
+async-lru==2.4.0
+    # via jupyterlab
+async-timeout==5.0.1
+    # via aiohttp
+attrs==26.1.0
+    # via
+    #   aiohttp
+    #   jsonschema
+    #   referencing
+av==13.0.0
+    # via -r .tools/requirements-gvhmr-cu128.txt
+babel==2.19.0
+    # via jupyterlab-server
+backports-tarfile==1.2.0
+    # via jaraco-context
+beautifulsoup4==4.15.0
+    # via nbconvert
+black==26.10.1
+    # via -r .tools/requirements-gvhmr-cu128.txt
+bleach==6.4.0
+    # via nbconvert
+certifi==2022.12.7
+    # via
+    #   httpcore
+    #   httpx
+    #   requests
+cffi==2.1.1
+    # via argon2-cffi-bindings
+charset-normalizer==2.1.1
+    # via requests
+cheroot==11.1.2
+    # via cherrypy
+cherrypy==18.10.0
+    # via wis3d
+chumpy==0.70
+    # via -r .tools/requirements-gvhmr-cu128.txt
+click==8.5.1
+    # via
+    #   black
+    #   huggingface-hub
+cloudpickle==3.1.3
+    # via joblib
+colorlog==6.12.0
+    # via hydra-colorlog
+comm==0.2.3
+    # via
+    #   ipykernel
+    #   ipywidgets
+contourpy==1.3.2
+    # via matplotlib
+cycler==0.12.1
+    # via matplotlib
+cython==3.3.2
+    # via cython-bbox
+cython-bbox==0.1.5
+    # via -r .tools/requirements-gvhmr-cu128.txt
+debugpy==1.8.22
+    # via ipykernel
+decorator==5.3.2
+    # via
+    #   ipdb
+    #   ipython
+defusedxml==0.7.1
+    # via nbconvert
+einops==0.8.2
+    # via -r .tools/requirements-gvhmr-cu128.txt
+exceptiongroup==1.3.2
+    # via
+    #   anyio
+    #   ipython
+executing==2.3.0
+    # via stack-data
+fastjsonschema==2.22.3
+    # via nbformat
+ffmpeg-python==0.2.0
+    # via -r .tools/requirements-gvhmr-cu128.txt
+filelock==4.1.0
+    # via
+    #   huggingface-hub
+    #   torch
+fonttools==4.65.0
+    # via matplotlib
+fqdn==1.6.0
+    # via jsonschema
+frozenlist==1.8.0
+    # via
+    #   aiohttp
+    #   aiosignal
+fsspec==2025.12.0
+    # via
+    #   huggingface-hub
+    #   lightning
+    #   pytorch-lightning
+    #   torch
+future==1.0.0
+    # via ffmpeg-python
+h11==0.16.0
+    # via
+    #   httpcore
+    #   httpcore2
+hf-xet==1.8.0
+    # via huggingface-hub
+httpcore==1.0.9
+    # via httpx
+httpcore2==2.3.0
+    # via httpx2
+httpx==0.29.0
+    # via jupyterlab
+httpx2==2.3.0
+    # via huggingface-hub
+huggingface-hub==2.6.0
+    # via timm
+hydra-colorlog==1.2.0
+    # via -r .tools/requirements-gvhmr-cu128.txt
+hydra-core==1.3.0
+    # via
+    #   -r .tools/requirements-gvhmr-cu128.txt
+    #   hydra-colorlog
+    #   hydra-zen
+hydra-zen==0.17.2
+    # via -r .tools/requirements-gvhmr-cu128.txt
+idna==3.4
+    # via
+    #   anyio
+    #   httpx
+    #   httpx2
+    #   jsonschema
+    #   requests
+    #   yarl
+imageio==2.34.1
+    # via
+    #   -r .tools/requirements-gvhmr-cu128.txt
+    #   scikit-image
+iopath==0.1.9
+    # via pytorch3d
+ipdb==0.13.13
+    # via -r .tools/requirements-gvhmr-cu128.txt
+ipykernel==7.3.0
+    # via
+    #   jupyter
+    #   jupyter-console
+    #   jupyterlab
+ipython==8.39.0
+    # via
+    #   ipdb
+    #   ipykernel
+    #   ipywidgets
+    #   jupyter-console
+ipywidgets==8.1.9
+    # via jupyter
+isoduration==20.11.0
+    # via jsonschema
+jaraco-collections==5.2.1
+    # via
+    #   cherrypy
+    #   tempora
+jaraco-context==6.1.2
+    # via
+    #   jaraco-text
+    #   tempora
+jaraco-functools==4.6.0
+    # via
+    #   cheroot
+    #   jaraco-text
+    #   tempora
+jaraco-text==4.3.0
+    # via jaraco-collections
+jedi==0.20.1
+    # via ipython
+jinja2==3.1.6
+    # via
+    #   jupyter-server
+    #   jupyterlab
+    #   jupyterlab-server
+    #   nbconvert
+    #   torch
+joblib==1.6.0
+    # via -r .tools/requirements-gvhmr-cu128.txt
+json5==0.17.3
+    # via jupyterlab-server
+jsonpointer==3.12
+    # via jsonschema
+jsonschema==4.26.0
+    # via
+    #   jupyter-events
+    #   jupyterlab-server
+    #   nbformat
+jsonschema-specifications==2025.9.1
+    # via jsonschema
+jupyter==1.1.1
+    # via -r .tools/requirements-gvhmr-cu128.txt
+jupyter-client==8.10.0
+    # via
+    #   ipykernel
+    #   jupyter-console
+    #   jupyter-server
+    #   nbclient
+jupyter-console==6.6.3
+    # via jupyter
+jupyter-core==5.9.1
+    # via
+    #   ipykernel
+    #   jupyter-client
+    #   jupyter-console
+    #   jupyter-server
+    #   jupyterlab
+    #   nbclient
+    #   nbconvert
+    #   nbformat
+jupyter-events==0.12.1
+    # via jupyter-server
+jupyter-lsp==2.3.1
+    # via jupyterlab
+jupyter-server==2.21.1
+    # via
+    #   jupyter-lsp
+    #   jupyterlab
+    #   jupyterlab-server
+    #   notebook
+    #   notebook-shim
+jupyter-server-terminals==0.5.4
+    # via jupyter-server
+jupyterlab==4.1.6
+    # via
+    #   jupyter
+    #   notebook
+jupyterlab-pygments==0.3.0
+    # via nbconvert
+jupyterlab-server==2.24.0
+    # via
+    #   jupyterlab
+    #   notebook
+jupyterlab-widgets==3.0.17
+    # via ipywidgets
+kiwisolver==1.5.1
+    # via matplotlib
+lapx==0.13.1
+    # via -r .tools/requirements-gvhmr-cu128.txt
+lark==1.3.1
+    # via rfc3987-syntax
+lazy-loader==0.6
+    # via scikit-image
+lightning==2.3.0
+    # via -r .tools/requirements-gvhmr-cu128.txt
+lightning-utilities==0.11.8
+    # via
+    #   lightning
+    #   pytorch-lightning
+    #   torchmetrics
+markdown-it-py==4.3.0
+    # via rich
+markupsafe==3.0.3
+    # via
+    #   jinja2
+    #   nbconvert
+matplotlib==3.10.9
+    # via
+    #   -r .tools/requirements-gvhmr-cu128.txt
+    #   seaborn
+    #   ultralytics
+matplotlib-inline==0.2.2
+    # via
+    #   ipykernel
+    #   ipython
+mdurl==0.1.2
+    # via markdown-it-py
+mistune==3.4.0
+    # via nbconvert
+more-itertools==11.1.0
+    # via
+    #   cheroot
+    #   cherrypy
+    #   jaraco-functools
+    #   jaraco-text
+mpmath==1.3.0
+    # via sympy
+multidict==7.1.0
+    # via
+    #   aiohttp
+    #   yarl
+mypy-extensions==1.0.0
+    # via black
+nbclient==0.11.0
+    # via nbconvert
+nbconvert==7.17.2
+    # via
+    #   jupyter
+    #   jupyter-server
+nbformat==5.11.1
+    # via
+    #   jupyter-server
+    #   nbclient
+    #   nbconvert
+nest-asyncio2==1.7.4
+    # via ipykernel
+networkx==3.4.2
+    # via
+    #   scikit-image
+    #   torch
+notebook==7.1.3
+    # via jupyter
+notebook-shim==0.2.4
+    # via
+    #   jupyterlab
+    #   notebook
+numpy==1.23.5
+    # via
+    #   -r .tools/requirements-gvhmr-cu128.txt
+    #   contourpy
+    #   cython-bbox
+    #   imageio
+    #   lapx
+    #   lightning
+    #   matplotlib
+    #   opencv-python
+    #   pandas
+    #   pycolmap
+    #   scikit-image
+    #   scipy
+    #   seaborn
+    #   smplx
+    #   tensorboardx
+    #   tifffile
+    #   torchmetrics
+    #   torchvision
+    #   transforms3d
+    #   trimesh
+    #   ultralytics
+    #   ultralytics-thop
+    #   wis3d
+nvidia-cublas-cu12==12.8.3.14
+    # via
+    #   nvidia-cudnn-cu12
+    #   nvidia-cusolver-cu12
+    #   torch
+nvidia-cuda-cupti-cu12==12.8.57
+    # via torch
+nvidia-cuda-nvrtc-cu12==12.8.61
+    # via torch
+nvidia-cuda-runtime-cu12==12.8.57
+    # via torch
+nvidia-cudnn-cu12==9.7.1.26
+    # via torch
+nvidia-cufft-cu12==11.3.3.41
+    # via torch
+nvidia-cufile-cu12==1.13.0.11
+    # via torch
+nvidia-curand-cu12==10.3.9.55
+    # via torch
+nvidia-cusolver-cu12==11.7.2.55
+    # via torch
+nvidia-cusparse-cu12==12.5.7.53
+    # via
+    #   nvidia-cusolver-cu12
+    #   torch
+nvidia-cusparselt-cu12==0.6.3
+    # via torch
+nvidia-nccl-cu12==2.26.2
+    # via torch
+nvidia-nvjitlink-cu12==12.8.61
+    # via
+    #   nvidia-cufft-cu12
+    #   nvidia-cusolver-cu12
+    #   nvidia-cusparse-cu12
+    #   torch
+nvidia-nvtx-cu12==12.8.55
+    # via torch
+omegaconf==2.4.0
+    # via
+    #   hydra-core
+    #   hydra-zen
+opencv-python==4.11.0.86
+    # via
+    #   -r .tools/requirements-gvhmr-cu128.txt
+    #   ultralytics
+overrides==7.7.0
+    # via jupyter-server
+packaging==24.1
+    # via
+    #   black
+    #   huggingface-hub
+    #   hydra-core
+    #   ipykernel
+    #   jupyter-events
+    #   jupyter-server
+    #   jupyterlab
+    #   jupyterlab-server
+    #   lazy-loader
+    #   lightning
+    #   lightning-utilities
+    #   matplotlib
+    #   nbconvert
+    #   pytorch-lightning
+    #   scikit-image
+    #   tensorboardx
+    #   torchmetrics
+pandas==2.3.3
+    # via
+    #   seaborn
+    #   ultralytics
+pandocfilters==1.5.1
+    # via nbconvert
+parso==0.8.7
+    # via jedi
+pathspec==1.1.1
+    # via black
+pexpect==4.9.0
+    # via ipython
+pillow==12.3.0
+    # via
+    #   imageio
+    #   matplotlib
+    #   scikit-image
+    #   torchvision
+    #   ultralytics
+    #   wis3d
+platformdirs==4.12.4
+    # via
+    #   black
+    #   jupyter-core
+portalocker==2.10.1
+    # via iopath
+portend==3.2.1
+    # via cherrypy
+prometheus-client==0.26.0
+    # via jupyter-server
+prompt-toolkit==3.0.53
+    # via
+    #   ipython
+    #   jupyter-console
+propcache==0.5.4
+    # via
+    #   aiohttp
+    #   yarl
+protobuf==7.36.2
+    # via tensorboardx
+psutil==7.2.2
+    # via
+    #   ipykernel
+    #   ultralytics
+ptyprocess==0.7.0
+    # via
+    #   pexpect
+    #   terminado
+pure-eval==0.2.4
+    # via stack-data
+py-cpuinfo==9.0.0
+    # via ultralytics
+pycolmap==4.2.1
+    # via -r .tools/requirements-gvhmr-cu128.txt
+pycparser==3.11
+    # via cffi
+pydantic==2.14.4
+    # via typer
+pydantic-core==2.50.5
+    # via pydantic
+pygments==2.21.0
+    # via
+    #   ipython
+    #   jupyter-console
+    #   nbconvert
+    #   rich
+pyparsing==3.3.3
+    # via matplotlib
+python-dateutil==3.0.0
+    # via
+    #   arrow
+    #   jupyter-client
+    #   matplotlib
+    #   pandas
+    #   tempora
+python-json-logger==4.2.0
+    # via jupyter-events
+pytokens==0.4.1
+    # via black
+pytorch-lightning==2.6.6
+    # via lightning
+pytorch3d @ https://wheels.astral.sh/artifacts/b15bb0c29a7b15130eb3d54c0756bd36ed7d1a408b65bc810e60c7a63a8a6464/pytorch3d-0.7.9+cu.12.8.torch.2.7-cp310-cp310-manylinux_2_27_x86_64.whl#sha256=b15bb0c29a7b15130eb3d54c0756bd36ed7d1a408b65bc810e60c7a63a8a6464
+    # via -r .tools/requirements-gvhmr-cu128.txt
+pytz==2026.6
+    # via pandas
+pyyaml==6.0.4
+    # via
+    #   huggingface-hub
+    #   jupyter-events
+    #   lightning
+    #   omegaconf
+    #   pytorch-lightning
+    #   timm
+    #   ultralytics
+pyzmq==27.3.0
+    # via
+    #   ipykernel
+    #   jupyter-client
+    #   jupyter-console
+    #   jupyter-server
+referencing==0.37.0
+    # via
+    #   jsonschema
+    #   jsonschema-specifications
+    #   jupyter-events
+requests==2.28.1
+    # via
+    #   jupyterlab-server
+    #   ultralytics
+rfc3339-validator==0.1.4
+    # via
+    #   jsonschema
+    #   jupyter-events
+rfc3986-validator==0.1.1
+    # via
+    #   jsonschema
+    #   jupyter-events
+rfc3987-syntax==1.1.0
+    # via jsonschema
+rich==15.0.0
+    # via
+    #   -r .tools/requirements-gvhmr-cu128.txt
+    #   typer
+rpds-py==0.30.0
+    # via
+    #   jsonschema
+    #   referencing
+safetensors==0.8.0
+    # via timm
+scikit-image==0.24.0
+    # via -r .tools/requirements-gvhmr-cu128.txt
+scipy==1.15.3
+    # via
+    #   chumpy
+    #   scikit-image
+    #   ultralytics
+    #   wis3d
+seaborn==0.13.2
+    # via ultralytics
+send2trash==2.2.0
+    # via jupyter-server
+setuptools==78.1.0
+    # via
+    #   -r .tools/requirements-gvhmr-cu128.txt
+    #   lightning-utilities
+    #   triton
+    #   zc-lockfile
+shellingham==1.5.4
+    # via typer
+six==1.17.0
+    # via
+    #   chumpy
+    #   python-dateutil
+    #   rfc3339-validator
+smplx==0.1.28
+    # via -r .tools/requirements-gvhmr-cu128.txt
+soupsieve==2.10
+    # via beautifulsoup4
+stack-data==0.6.3
+    # via ipython
+sympy==1.14.0
+    # via torch
+tempora==5.13.0
+    # via portend
+tensorboardx==2.6.5
+    # via -r .tools/requirements-gvhmr-cu128.txt
+termcolor==3.3.0
+    # via -r .tools/requirements-gvhmr-cu128.txt
+terminado==0.18.1
+    # via
+    #   jupyter-server
+    #   jupyter-server-terminals
+tifffile==2025.5.10
+    # via scikit-image
+timm==0.9.12
+    # via -r .tools/requirements-gvhmr-cu128.txt
+tinycss2==1.5.1
+    # via bleach
+tomli==2.5.0
+    # via
+    #   black
+    #   huggingface-hub
+    #   ipdb
+    #   jupyterlab
+torch==2.7.1+cu128
+    # via
+    #   -r .tools/requirements-gvhmr-cu128.txt
+    #   lightning
+    #   pytorch-lightning
+    #   pytorch3d
+    #   smplx
+    #   timm
+    #   torchmetrics
+    #   torchvision
+    #   ultralytics
+    #   ultralytics-thop
+    #   wis3d
+torchmetrics==1.0.3
+    # via
+    #   lightning
+    #   pytorch-lightning
+torchvision==0.22.1+cu128
+    # via
+    #   -r .tools/requirements-gvhmr-cu128.txt
+    #   timm
+    #   ultralytics
+tornado==6.5.10
+    # via
+    #   ipykernel
+    #   jupyter-client
+    #   jupyter-server
+    #   jupyterlab
+    #   notebook
+    #   terminado
+tqdm==4.66.5
+    # via
+    #   huggingface-hub
+    #   iopath
+    #   lightning
+    #   pytorch-lightning
+    #   ultralytics
+traitlets==5.16.1
+    # via
+    #   ipykernel
+    #   ipython
+    #   ipywidgets
+    #   jupyter-client
+    #   jupyter-console
+    #   jupyter-core
+    #   jupyter-events
+    #   jupyter-server
+    #   jupyterlab
+    #   matplotlib-inline
+    #   nbclient
+    #   nbconvert
+    #   nbformat
+transforms3d==0.4.2
+    # via wis3d
+trimesh==5.2.2
+    # via
+    #   -r .tools/requirements-gvhmr-cu128.txt
+    #   wis3d
+triton==3.3.1
+    # via torch
+truststore==0.10.5
+    # via
+    #   httpcore2
+    #   httpx2
+typer==0.29.1
+    # via typer-slim
+typer-slim==0.24.0
+    # via jaraco-text
+typing-extensions==4.16.0
+    # via
+    #   aiohttp
+    #   aiosignal
+    #   anyio
+    #   async-lru
+    #   beautifulsoup4
+    #   black
+    #   exceptiongroup
+    #   huggingface-hub
+    #   hydra-zen
+    #   ipython
+    #   jupyter-client
+    #   lightning
+    #   lightning-utilities
+    #   mistune
+    #   multidict
+    #   pydantic
+    #   pydantic-core
+    #   pytorch-lightning
+    #   referencing
+    #   tempora
+    #   torch
+    #   typing-inspection
+typing-inspection==0.4.5
+    # via pydantic
+tzdata==2026.6
+    # via
+    #   arrow
+    #   pandas
+    #   python-dateutil
+ultralytics==8.2.42
+    # via -r .tools/requirements-gvhmr-cu128.txt
+ultralytics-thop==2.2.5
+    # via ultralytics
+uri-template==1.3.0
+    # via jsonschema
+urllib3==1.26.13
+    # via requests
+wcwidth==0.9.6
+    # via prompt-toolkit
+webcolors==25.10.0
+    # via jsonschema
+webencodings==0.6.1
+    # via
+    #   bleach
+    #   tinycss2
+websocket-client==1.9.2
+    # via jupyter-server
+widgetsnbextension==4.0.16
+    # via ipywidgets
+wis3d==1.0.1
+    # via -r .tools/requirements-gvhmr-cu128.txt
+yacs==0.1.8
+yarl==1.25.1
+    # via aiohttp
+zc-lockfile==4.0
+    # via cherrypy
